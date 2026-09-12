@@ -1,12 +1,18 @@
 # Password_Strength_Checker
 This is my 2nd task during my CEH internship at Tamizhan Skills 
 
-Problem Statement: Weak passwords are a major reason for data breaches.
-Solution : Developed a light weight tool which has following functionalities: 
+Problem Statement: 
+Weak passwords are a major reason for data breaches.
+
+Solution : 
+Developed a light weight tool which has following functionalities: 
 		check the password strength and rate it on a scale of 10, 
 		suggests modifications needed to enhance the password strength,
 		generates new highly secure passwords 
-Tech Stack and Libraries used are Python , pynput, os module, pyinstaller , NLTK , Regex 
+
+Tech Stack and Libraries used are :
+Python , pynput, os module, pyinstaller , NLTK , Regex 
+
 explanation:
 Imports and Dependencies:
 Imports ttkbootstrap (aliased as tb) for modern-themed GUI components, along with constants from ttkbootstrap.constants.
